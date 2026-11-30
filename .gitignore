@@ -26,3 +26,6 @@ dist-ssr
 .env.local
 .env.rtf
 .vercel
+
+# sync tool databases
+.sync_*
